@@ -1,0 +1,18 @@
+-- WedSnap Seed Data
+-- NOTE: Do NOT use this for admin user creation.
+-- Instead, run the backend setup endpoint: POST /api/v1/admin/setup
+-- This seed only creates a sample wedding for testing.
+
+-- Sample wedding (for testing gallery page)
+-- INSERT INTO weddings (slug, couple_names, bride_name, groom_name, wedding_date, venue, description, is_public)
+-- VALUES (
+--     'sample-wedding-2026',
+--     'Priya & Arjun',
+--     'Priya Sharma',
+--     'Arjun Nair',
+--     '2026-12-15',
+--     'The Leela Palace, New Delhi',
+--     'A beautiful winter wedding celebration',
+--     true
+-- );
+-- Uncomment the above after creating your first admin user.

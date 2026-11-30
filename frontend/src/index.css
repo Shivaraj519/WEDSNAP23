@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-cream text-text-primary font-sans;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3 {
+    @apply font-serif;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-cream-dark;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-champagne rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-accent-primary;
+  }
+
+  /* Focus styles */
+  *:focus-visible {
+    @apply outline-none ring-2 ring-accent-primary ring-offset-2;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-accent-primary text-white px-6 py-3 rounded font-sans font-medium text-sm tracking-wide transition-all duration-200 hover:bg-accent-dark hover:shadow-md active:scale-95;
+  }
+
+  .btn-secondary {
+    @apply border border-text-primary text-text-primary px-6 py-3 rounded font-sans font-medium text-sm tracking-wide transition-all duration-200 hover:bg-text-primary hover:text-cream;
+  }
+
+  .card {
+    @apply bg-white rounded-lg shadow-sm border border-cream-dark;
+  }
+
+  .section-title {
+    @apply font-serif text-3xl md:text-4xl text-text-primary leading-tight;
+  }
+
+  .section-subtitle {
+    @apply text-text-secondary font-sans text-lg leading-relaxed;
+  }
+
+  /* Masonry grid */
+  .masonry-grid {
+    display: flex;
+    margin-left: -16px;
+    width: auto;
+  }
+
+  .masonry-grid-column {
+    padding-left: 16px;
+    background-clip: padding-box;
+  }
+
+  .masonry-grid-column > div {
+    margin-bottom: 16px;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .transition-default {
+    @apply transition-all duration-200 ease-in-out;
+  }
+}
